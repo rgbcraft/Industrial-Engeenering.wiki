@@ -1,0 +1,1 @@
+La Presa d'acqua permette di aspirare e pompare l'acqua salata presente sui fondali oceanici, pronta per essere inserita nel [Generatore a osmosi](https://github.com/alex3025/Industrial-Engeenering/wiki/Generatore-a-osmosi)

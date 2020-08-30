@@ -15,7 +15,7 @@ La Industrial Engineering rende possibile la creazione di una raffineria petrolc
 !INSERIRE SCHEMA
 
 ### Macchinari
-* Torre distillazione atmosferica (atmospheric distillation tower)
+* [Torre distillazione atmosferica](https://github.com/alex3025/Industrial-Engeenering/wiki/Home/Torre-distillazione-atmosferica) (atmospheric distillation tower)
 * Torre distillazione sotto vuoto (vacuum distillation tower)
 * Unità di cracking catalitico (catalytic cracking unit)
 * Unità di reforming catalitico (catalytic reforming unit)
@@ -28,3 +28,15 @@ La Industrial Engineering rende possibile la creazione di una raffineria petrolc
 * Forno pirolitico a vapore (steam pyrolitic oven)
 * Riscaldatore per Bunker C (Bunker C heater)
 * Torcia inceneritrice (flare)
+
+### Liquidi e gas
+
+* GPL
+* Benzina
+* Nafta (cherosene)
+* HFO (olio combustibile pesante)
+* Residuo greggio
+* Bunker C
+* Paraffina
+* Olio lubrificante
+* Bitume

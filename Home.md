@@ -40,3 +40,14 @@ La Industrial Engineering rende possibile la creazione di una raffineria petrolc
 * Paraffina
 * Olio lubrificante
 * Bitume
+
+## Settore energie rinnovabili
+
+### Macchinari
+
+* Presa d'acqua
+* [Generatore a osmosi](Generatore-a-osmosi)
+
+### Liquidi
+
+* Acqua salata

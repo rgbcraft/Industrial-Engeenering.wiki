@@ -1,0 +1,1 @@
+Il greggio (Buildcraft) è la base della petrolchimica. Da esso si possono estrarre moltissimi prodotti e carburanti.
